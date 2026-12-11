@@ -140,7 +140,7 @@ NDK (arm64 only).
 ## Building
 
 ```
-git clone --recurse-submodules https://github.com/00Ahmad/FreeRaven.git
+git clone --recurse-submodules https://github.com/00Ahmad/FreeRaven_App.git
 cd FreeRaven
 ./gradlew :app:assembleDebug      # needs the Android SDK, NDK 30 and CMake 3.31
 ./gradlew testDebugUnitTest

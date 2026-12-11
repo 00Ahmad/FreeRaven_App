@@ -20,7 +20,7 @@ All library versions live in [`gradle/libs.versions.toml`](gradle/libs.versions.
 llama.cpp and whisper.cpp are git submodules, pinned to the commits the app is tested with:
 
 ```
-git clone --recurse-submodules https://github.com/00Ahmad/FreeRaven.git
+git clone --recurse-submodules https://github.com/00Ahmad/FreeRaven_App.git
 # or, in an existing clone:
 git submodule update --init --depth 1
 ```
